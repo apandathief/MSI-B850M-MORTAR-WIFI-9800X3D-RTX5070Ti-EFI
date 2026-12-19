@@ -27,10 +27,10 @@
 
 选择 Releases 附件 `B850M-MORTAR-WIFI-EFI-1.0.0.zip`，解压后应看到 `EFI/BOOT/BOOTx64.efi`、`EFI/OC/OpenCore.efi` 和 `EFI/OC/config.plist`。GitHub 自动生成的 Source code 压缩包仅用于查看源码和自行组装。
 
-下载包 SHA-256（解压前核对）
+本次更新修正了包内 README 和来源声明中的仓库链接，111 个 EFI 文件保持不变。请以此处的 SHA-256 核对新下载的 ZIP。
 
 ```text
-268b88ad6df63dc41785fd2341d15025c15dbc36996e0f8c59a77f6b55ea9cb1
+b13f1cc25740c609c463c947d7b08ae0bf09d71eb3beccf99a87ef9b57310447
 ```
 
 <details>
