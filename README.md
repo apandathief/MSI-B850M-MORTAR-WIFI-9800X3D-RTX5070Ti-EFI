@@ -1,6 +1,6 @@
 # MSI MAG B850M MORTAR WIFI · Ryzen 7 9800X3D · RTX 5070 Ti
 
-**[直接下载完整 EFI 1.0.0（ZIP）](https://github.com/apandathief/hackintosh/releases/download/efi-1.0.0/B850M-MORTAR-WIFI-EFI-1.0.0.zip)** · [发布说明](https://github.com/apandathief/hackintosh/releases/tag/efi-1.0.0) · [配置预览](OpenCore/OC/config.plist) · [文件校验表](efi-files.json)
+**[直接下载完整 EFI 1.0.0（ZIP）](https://github.com/apandathief/MSI-B850M-MORTAR-WIFI-9800X3D-RTX5070Ti-EFI/releases/download/efi-1.0.0/B850M-MORTAR-WIFI-EFI-1.0.0.zip)** · [发布说明](https://github.com/apandathief/MSI-B850M-MORTAR-WIFI-9800X3D-RTX5070Ti-EFI/releases/tag/efi-1.0.0) · [配置预览](OpenCore/OC/config.plist) · [文件校验表](efi-files.json)
 
 适用于 macOS Tahoe 26.7.3（25G342）和 OpenCore 1.0.9。完整包内含 **EFI/BOOT 和 EFI/OC**，解压即可配置，无需运行组装脚本或另行下载引导组件。请先填写自己的 SMBIOS 身份，再用备用 U 盘测试。系统层 NVIDIA 驱动仍需独立安装。
 
@@ -37,7 +37,7 @@
 <summary>可选：从源码重新组装同一份 EFI</summary>
 
 
-下载 [源码 ZIP](https://github.com/apandathief/hackintosh/archive/refs/tags/efi-1.0.0.zip) 并解压，在解压目录中打开终端。使用 Python 3.9 或更新版本及 curl，无需第三方 Python 包或管理员权限。
+下载 [源码 ZIP](https://github.com/apandathief/MSI-B850M-MORTAR-WIFI-9800X3D-RTX5070Ti-EFI/archive/refs/tags/efi-1.0.0.zip) 并解压，在解压目录中打开终端。使用 Python 3.9 或更新版本及 curl，无需第三方 Python 包或管理员权限。
 
 ```sh
 python3 build_efi.py
