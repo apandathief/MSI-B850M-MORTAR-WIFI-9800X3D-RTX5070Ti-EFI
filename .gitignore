@@ -1,0 +1,11 @@
+.DS_Store
+._*
+/EFI/
+/config.plist
+/NMXVolume/deps/
+/NMXVolume/build/
+/NMXVolume/gain.inc
+/out/
+*.zip
+*.log
+__pycache__/
