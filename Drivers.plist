@@ -12,7 +12,7 @@
 				<key>BundlePath</key>
 				<string>Lilu.kext</string>
 				<key>Comment</key>
-				<string>Lilu</string>
+				<string></string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -30,7 +30,7 @@
 				<key>BundlePath</key>
 				<string>NMXVolume.kext</string>
 				<key>Comment</key>
-				<string>NMXVolume</string>
+				<string>NMXAudio NVIDIA software volume</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -48,7 +48,7 @@
 				<key>BundlePath</key>
 				<string>AMFIPass.kext</string>
 				<key>Comment</key>
-				<string>AMFIPass</string>
+				<string></string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -66,7 +66,7 @@
 				<key>BundlePath</key>
 				<string>AppleMCEReporterDisabler.kext</string>
 				<key>Comment</key>
-				<string>AppleMCEReporterDisabler</string>
+				<string></string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -84,7 +84,7 @@
 				<key>BundlePath</key>
 				<string>RTL812xLucy.kext</string>
 				<key>Comment</key>
-				<string>RTL812xLucy</string>
+				<string></string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -102,7 +102,7 @@
 				<key>BundlePath</key>
 				<string>RestrictEvents.kext</string>
 				<key>Comment</key>
-				<string>RestrictEvents</string>
+				<string></string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -120,7 +120,7 @@
 				<key>BundlePath</key>
 				<string>USBToolBox.kext</string>
 				<key>Comment</key>
-				<string>USBToolBox</string>
+				<string></string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -138,7 +138,7 @@
 				<key>BundlePath</key>
 				<string>VirtualSMC.kext</string>
 				<key>Comment</key>
-				<string>VirtualSMC</string>
+				<string></string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -156,7 +156,7 @@
 				<key>BundlePath</key>
 				<string>WhateverGreen.kext</string>
 				<key>Comment</key>
-				<string>WhateverGreen</string>
+				<string></string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -174,7 +174,7 @@
 				<key>BundlePath</key>
 				<string>UTBMap.kext</string>
 				<key>Comment</key>
-				<string>UTBMap</string>
+				<string>Chipset internal USB probe; external ports 13 and 14 temporarily excluded</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -192,7 +192,7 @@
 				<key>BundlePath</key>
 				<string>BlueToolFixup.kext</string>
 				<key>Comment</key>
-				<string>BlueToolFixup</string>
+				<string>Qualcomm WCN7850 verified release; Tahoe test</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -210,7 +210,7 @@
 				<key>BundlePath</key>
 				<string>IntelBTPatcher.kext</string>
 				<key>Comment</key>
-				<string>IntelBTPatcher</string>
+				<string>Qualcomm WCN7850 verified release; Tahoe test</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -228,7 +228,7 @@
 				<key>BundlePath</key>
 				<string>BluetoothWCN7850.kext</string>
 				<key>Comment</key>
-				<string>BluetoothWCN7850</string>
+				<string>Qualcomm WCN7850 verified release; Tahoe test</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -246,7 +246,7 @@
 				<key>BundlePath</key>
 				<string>AirportWCN7850.kext</string>
 				<key>Comment</key>
-				<string>AirportWCN7850</string>
+				<string>WCN7850 beta.4 w11-20261130 AWDL</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -255,6 +255,24 @@
 				<string>25.99.99</string>
 				<key>MinKernel</key>
 				<string>25.0.0</string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>BundlePath</key>
+				<string>SMCNvidiaGPU.kext</string>
+				<key>Comment</key>
+				<string>SMCNvidiaGPU - NVIDIA GPU sensors (VirtualSMC plugin + RUSD)</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/SMCNvidiaGPU</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>

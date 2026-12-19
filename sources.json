@@ -1,0 +1,119 @@
+{
+  "amfi": {
+    "files": {
+      "OC/Kexts/AMFIPass.kext/Contents/Info.plist": "AMFIPass.kext/Contents/Info.plist",
+      "OC/Kexts/AMFIPass.kext/Contents/MacOS/AMFIPass": "AMFIPass.kext/Contents/MacOS/AMFIPass",
+      "OC/Kexts/AMFIPass.kext/Contents/_CodeSignature/CodeResources": "AMFIPass.kext/Contents/_CodeSignature/CodeResources"
+    },
+    "url": "https://raw.githubusercontent.com/dortania/OpenCore-Legacy-Patcher/24e489515bb67e24e31e916705de12158afdce92/payloads/Kexts/Acidanthera/AMFIPass-v1.4.1-RELEASE.zip"
+  },
+  "ethernet": {
+    "files": {
+      "OC/Kexts/RTL812xLucy.kext/Contents/Info.plist": "RTL812xLucy-V1.1.3/Release/RTL812xLucy.kext/Contents/Info.plist",
+      "OC/Kexts/RTL812xLucy.kext/Contents/MacOS/RTL812xLucy": "RTL812xLucy-V1.1.3/Release/RTL812xLucy.kext/Contents/MacOS/RTL812xLucy",
+      "OC/Kexts/RTL812xLucy.kext/Contents/_CodeSignature/CodeResources": "RTL812xLucy-V1.1.3/Release/RTL812xLucy.kext/Contents/_CodeSignature/CodeResources"
+    },
+    "url": "https://github.com/Mieze/RTL812xLucy/releases/download/v1.1.3/RTL812xLucy-V1.1.3.zip"
+  },
+  "mce": {
+    "files": {
+      "OC/Kexts/AppleMCEReporterDisabler.kext/Contents/Info.plist": "AppleMCEReporterDisabler.kext/Contents/Info.plist"
+    },
+    "url": "https://raw.githubusercontent.com/dortania/OpenCore-Legacy-Patcher/24e489515bb67e24e31e916705de12158afdce92/payloads/Kexts/Misc/AppleMCEReporterDisabler-v1.0.0.zip"
+  },
+  "oc": {
+    "files": {
+      "OC/Drivers/HfsPlus.efi": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Drivers/HfsPlus.efi",
+      "OC/Drivers/apfs_aligned.efi": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Drivers/apfs_aligned.efi",
+      "OC/Resources/Font/Font_1x.bin": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Font/Font_1x.bin",
+      "OC/Resources/Font/Font_1x.png": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Font/Font_1x.png",
+      "OC/Resources/Font/Font_2x.bin": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Font/Font_2x.bin",
+      "OC/Resources/Font/Font_2x.png": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Font/Font_2x.png",
+      "OC/Resources/Font/Terminus.hex": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Font/Terminus.hex",
+      "OC/Resources/Font/TerminusCore.hex": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Font/TerminusCore.hex",
+      "OC/Resources/Image/Acidanthera/GoldenGate/AppleRecv.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/AppleRecv.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/AppleTM.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/AppleTM.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/BtnFocus.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/BtnFocus.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Cursor.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Cursor.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Dot.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Dot.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Enter.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Enter.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/ExtAppleRecv.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/ExtAppleRecv.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/ExtAppleTM.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/ExtAppleTM.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/ExtHardDrive.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/ExtHardDrive.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/FirmwareSettings.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/FirmwareSettings.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/HardDrive.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/HardDrive.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Left.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Left.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Lock.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Lock.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/NetworkBoot.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/NetworkBoot.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/OpticalDrive.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/OpticalDrive.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Password.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Password.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Restart.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Restart.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Right.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Right.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Selected.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Selected.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Selector.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Selector.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/SetDefault.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/SetDefault.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Shell.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Shell.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/ShutDown.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/ShutDown.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Tool.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Tool.icns",
+      "OC/Resources/Image/Acidanthera/GoldenGate/Windows.icns": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Image/Acidanthera/GoldenGate/Windows.icns",
+      "OC/Resources/Label/Apple.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Apple.l2x",
+      "OC/Resources/Label/Apple.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Apple.lbl",
+      "OC/Resources/Label/AppleRecv.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/AppleRecv.l2x",
+      "OC/Resources/Label/AppleRecv.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/AppleRecv.lbl",
+      "OC/Resources/Label/AppleTM.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/AppleTM.l2x",
+      "OC/Resources/Label/AppleTM.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/AppleTM.lbl",
+      "OC/Resources/Label/EFIBoot.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/EFIBoot.l2x",
+      "OC/Resources/Label/EFIBoot.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/EFIBoot.lbl",
+      "OC/Resources/Label/FirmwareSettings.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/FirmwareSettings.l2x",
+      "OC/Resources/Label/FirmwareSettings.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/FirmwareSettings.lbl",
+      "OC/Resources/Label/NetworkBoot.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/NetworkBoot.l2x",
+      "OC/Resources/Label/NetworkBoot.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/NetworkBoot.lbl",
+      "OC/Resources/Label/Other.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Other.l2x",
+      "OC/Resources/Label/Other.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Other.lbl",
+      "OC/Resources/Label/ResetNVRAM.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/ResetNVRAM.l2x",
+      "OC/Resources/Label/ResetNVRAM.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/ResetNVRAM.lbl",
+      "OC/Resources/Label/SIPDisabled.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/SIPDisabled.l2x",
+      "OC/Resources/Label/SIPDisabled.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/SIPDisabled.lbl",
+      "OC/Resources/Label/SIPEnabled.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/SIPEnabled.l2x",
+      "OC/Resources/Label/SIPEnabled.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/SIPEnabled.lbl",
+      "OC/Resources/Label/Shell.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Shell.l2x",
+      "OC/Resources/Label/Shell.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Shell.lbl",
+      "OC/Resources/Label/Tool.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Tool.l2x",
+      "OC/Resources/Label/Tool.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Tool.lbl",
+      "OC/Resources/Label/Windows.l2x": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Windows.l2x",
+      "OC/Resources/Label/Windows.lbl": "OcBinaryData-c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Resources/Label/Windows.lbl"
+    },
+    "url": "https://codeload.github.com/acidanthera/OcBinaryData/zip/c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7"
+  },
+  "qwz": {
+    "files": {
+      "OC/Kexts/QwzAirport.kext/Contents/Info.plist": "QwzWifi-0.0.27_QwzAirport-0.3.17/QwzAirport.kext/Contents/Info.plist",
+      "OC/Kexts/QwzAirport.kext/Contents/MacOS/QwzAirport": "QwzWifi-0.0.27_QwzAirport-0.3.17/QwzAirport.kext/Contents/MacOS/QwzAirport",
+      "OC/Kexts/QwzAirport.kext/Contents/_CodeSignature/CodeResources": "QwzWifi-0.0.27_QwzAirport-0.3.17/QwzAirport.kext/Contents/_CodeSignature/CodeResources",
+      "OC/Kexts/QwzWifi.kext/Contents/Info.plist": "QwzWifi-0.0.27_QwzAirport-0.3.17/QwzWifi.kext/Contents/Info.plist",
+      "OC/Kexts/QwzWifi.kext/Contents/MacOS/QwzWifi": "QwzWifi-0.0.27_QwzAirport-0.3.17/QwzWifi.kext/Contents/MacOS/QwzWifi"
+    },
+    "url": "https://github.com/f0xeri/qwz-macos/releases/download/v0.0.27/QwzWifi-0.0.27_QwzAirport-0.3.17-macOS-x86_64.zip"
+  },
+  "usb": {
+    "files": {
+      "OC/Kexts/USBToolBox.kext/Contents/Info.plist": "USBToolBox.kext/Contents/Info.plist",
+      "OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": "USBToolBox.kext/Contents/MacOS/USBToolBox",
+      "OC/Kexts/UTBDefault.kext/Contents/Info.plist": "UTBDefault.kext/Contents/Info.plist"
+    },
+    "url": "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip"
+  },
+  "wcn": {
+    "files": {
+      "OC/Kexts/AirportWCN7850.kext/Contents/Info.plist": "WCN7850-macOS-1.0.0-beta.4/AirportWCN7850.kext/Contents/Info.plist",
+      "OC/Kexts/AirportWCN7850.kext/Contents/MacOS/AirportWCN7850": "WCN7850-macOS-1.0.0-beta.4/AirportWCN7850.kext/Contents/MacOS/AirportWCN7850",
+      "OC/Kexts/BlueToolFixup.kext/Contents/Info.plist": "WCN7850-macOS-1.0.0-beta.4/BlueToolFixup.kext/Contents/Info.plist",
+      "OC/Kexts/BlueToolFixup.kext/Contents/MacOS/BlueToolFixup": "WCN7850-macOS-1.0.0-beta.4/BlueToolFixup.kext/Contents/MacOS/BlueToolFixup",
+      "OC/Kexts/BluetoothWCN7850.kext/Contents/Info.plist": "WCN7850-macOS-1.0.0-beta.4/BluetoothWCN7850.kext/Contents/Info.plist",
+      "OC/Kexts/BluetoothWCN7850.kext/Contents/MacOS/BluetoothWCN7850": "WCN7850-macOS-1.0.0-beta.4/BluetoothWCN7850.kext/Contents/MacOS/BluetoothWCN7850",
+      "OC/Kexts/IntelBTPatcher.kext/Contents/Info.plist": "WCN7850-macOS-1.0.0-beta.4/IntelBTPatcher.kext/Contents/Info.plist",
+      "OC/Kexts/IntelBTPatcher.kext/Contents/MacOS/IntelBTPatcher": "WCN7850-macOS-1.0.0-beta.4/IntelBTPatcher.kext/Contents/MacOS/IntelBTPatcher"
+    },
+    "url": "https://github.com/Marc051297/WCN7850-macOS/releases/download/v1.0.0-beta.4/WCN7850-macOS-1.0.0-beta.4.zip"
+  }
+}

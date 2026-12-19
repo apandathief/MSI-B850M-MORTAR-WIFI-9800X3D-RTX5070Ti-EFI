@@ -9,3 +9,4 @@
 *.zip
 *.log
 __pycache__/
+/out-efi/

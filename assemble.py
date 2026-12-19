@@ -47,9 +47,11 @@ def main():
         target.write_bytes(data)
         if '/MacOS/' in path:
             target.chmod(0o755)
-    for name, parent in [('NMXVolume.kext', 'NMXVolume'), ('UTBMap.kext', 'Kexts')]:
+    for name, parent in [('NMXVolume.kext', 'NMXVolume'), ('UTBMap.kext', 'Kexts'),
+                         ('SMCNvidiaGPU.kext', 'OpenCore/OC/Kexts')]:
         shutil.copytree(ROOT / parent / name, dest / name)
     shutil.copy(ROOT / 'NMXVolume/Lilu-LICENSE.txt', args.output)
+    shutil.copytree(ROOT / 'Notices', args.output / 'Notices')
     shutil.copy(ROOT / 'LICENSE', args.output)
     shutil.copy(ROOT / 'Drivers.plist', args.output)
     for entry in entries:
