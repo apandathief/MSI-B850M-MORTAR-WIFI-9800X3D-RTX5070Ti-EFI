@@ -1,8 +1,8 @@
 # MSI MAG B850M MORTAR WIFI · Ryzen 7 9800X3D · RTX 5070 Ti
 
-[下载 EFI 组装包（ZIP）](https://github.com/apandathief/hackintosh/archive/refs/tags/efi-1.0.0.zip) · [查看配置](OpenCore/OC/config.plist) · [文件校验表](efi-files.json) · [上游来源](sources.json)
+**[直接下载完整 EFI 1.0.0（ZIP）](https://github.com/apandathief/hackintosh/releases/download/efi-1.0.0/B850M-MORTAR-WIFI-EFI-1.0.0.zip)** · [发布说明](https://github.com/apandathief/hackintosh/releases/tag/efi-1.0.0) · [配置预览](OpenCore/OC/config.plist) · [文件校验表](efi-files.json)
 
-这份 OpenCore 配置来自已启动的 macOS Tahoe 26.7.3（25G342）系统盘。解压后运行一次脚本，得到完整的 **EFI/BOOT 和 EFI/OC**。仓库里的 OpenCore 目录只包含随包分发的部分，直接复制它会缺少启动文件。首次组装需要联网，首次引导必须填入自己的 SMBIOS 身份。
+适用于 macOS Tahoe 26.7.3（25G342）和 OpenCore 1.0.9。完整包内含 **EFI/BOOT 和 EFI/OC**，解压即可配置，无需运行组装脚本或另行下载引导组件。请先填写自己的 SMBIOS 身份，再用备用 U 盘测试。系统层 NVIDIA 驱动仍需独立安装。
 
 > **安全提示**　配置保留了测试环境的 AMFI 放宽参数、`csr-active-config = 430A0000`、`SecureBootModel = Disabled` 和调试参数。会降低系统保护，且部分 NVRAM 设置可能在拔掉 U 盘后保留。请先检查配置，备份现有 EFI 与重要数据。若无法接受这些设置，请勿直接使用。
 
@@ -23,9 +23,21 @@
 
 ## 从下载到首次启动
 
-### 1. 组装完整 EFI
+### 1. 下载并解压
 
-下载上方 ZIP 并解压，在解压目录中打开终端。使用 Python 3.9 或更新版本及 curl，无需第三方 Python 包或管理员权限。
+选择 Releases 附件 `B850M-MORTAR-WIFI-EFI-1.0.0.zip`，解压后应看到 `EFI/BOOT/BOOTx64.efi`、`EFI/OC/OpenCore.efi` 和 `EFI/OC/config.plist`。GitHub 自动生成的 Source code 压缩包仅用于查看源码和自行组装。
+
+下载包 SHA-256（解压前核对）
+
+```text
+268b88ad6df63dc41785fd2341d15025c15dbc36996e0f8c59a77f6b55ea9cb1
+```
+
+<details>
+<summary>可选：从源码重新组装同一份 EFI</summary>
+
+
+下载 [源码 ZIP](https://github.com/apandathief/hackintosh/archive/refs/tags/efi-1.0.0.zip) 并解压，在解压目录中打开终端。使用 Python 3.9 或更新版本及 curl，无需第三方 Python 包或管理员权限。
 
 ```sh
 python3 build_efi.py
@@ -35,9 +47,11 @@ python3 build_efi.py
 
 网络受限时，按 sources.json 中的 URL 手工下载，依次以对应键名保存为 `amfi.zip`、`ethernet.zip`、`mce.zip`、`oc.zip`、`qwz.zip`、`usb.zip`、`wcn.zip`，再运行 `python3 build_efi.py --offline /path/to/archives`。校验失败时请排查文件版本，勿略过验证。
 
-### 2. 只编辑输出副本
+</details>
 
-用 [ProperTree](https://github.com/corpnewt/ProperTree) 打开 `out-efi/EFI/OC/config.plist`。使用 [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) 或 OpenCore 自带的 macserial 为 MacPro7,1 准备独立身份。已有同机型正常配置的用户可沿用自己的原有身份。
+### 2. 填写本机身份
+
+用 [ProperTree](https://github.com/corpnewt/ProperTree) 打开解压后的 `EFI/OC/config.plist`。使用 [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) 或 OpenCore 自带的 macserial 为 MacPro7,1 准备独立身份。已有同机型正常配置的用户可沿用自己的原有身份。
 
 | PlatformInfo → Generic | 应填内容 |
 | --- | --- |
@@ -55,7 +69,7 @@ python3 build_efi.py
 
 ### 3. 先从备用 U 盘测试
 
-1. 保留独立的可启动回退盘。将生成的 EFI 目录复制到备用 FAT32 引导分区根目录，确认路径为 `EFI/BOOT/BOOTx64.efi`、`EFI/OC/OpenCore.efi` 和 `EFI/OC/config.plist`，避免多套一层 EFI。
+1. 保留独立的可启动回退盘。将配置好的 EFI 目录复制到备用 FAT32 引导分区根目录，确认路径为 `EFI/BOOT/BOOTx64.efi`、`EFI/OC/OpenCore.efi` 和 `EFI/OC/config.plist`，避免多套一层 EFI。
 2. 从主板一次性启动菜单选择 UEFI U 盘，进入 OpenCore 后选择已有 macOS。保留原系统盘引导不动。依次检查显示、键鼠、存储、音量、网卡、蓝牙、重启及冷启动。
 3. 如果失败，拔掉测试盘，改用原来的引导盘。需要迁移时仅替换已备份目标盘上的 BOOT 与 OC，保留 APPLE、Microsoft 等其他引导目录。不要根据别人的 disk 编号操作自己的磁盘。
 
@@ -139,6 +153,6 @@ bash build.sh
 
 ## 许可与第三方声明
 
-[Notices](Notices/) 保留上游声明。SMCNvidiaGPU 2.6 来自 NullMoth 3.4.1，按 [PolyForm Noncommercial 1.0.0](Notices/NullMoth-3.4.1.txt) 提供，仅限许可允许的用途。Required Notice: Copyright (c) 2026 NullMoth Systems (https://nullmothsystems.com)。[OpenCore](Notices/OpenCorePkg.txt) 和随包的 Acidanthera 组件保留各自的 BSD 许可。第三方组件的版本、来源与授权不受根目录 MIT 许可替代。
+[Notices](Notices/) 保留上游声明。SMCNvidiaGPU 2.6 来自 NullMoth 3.4.1，按 [PolyForm Noncommercial 1.0.0](Notices/NullMoth-3.4.1.txt) 提供，仅限许可允许的用途。Required Notice: Copyright (c) 2026 NullMoth Systems (<https://nullmothsystems.com>)。 [OpenCore](Notices/OpenCorePkg.txt) 和随包的 Acidanthera 组件保留各自的 BSD 许可。第三方组件的版本、来源与授权不受根目录 MIT 许可替代。
 
-原创代码、脚本和文档使用 [MIT](LICENSE)。NMXVolume 链接了 Lilu 插件启动代码，分发时请保留 [Lilu 版权及许可声明](NMXVolume/Lilu-LICENSE.txt)。其余第三方驱动、固件和依赖遵循各自的许可，未随仓库重新授权。无线发行包包含 GPL、MIT 及独立固件条款，详见发行 ZIP 的 licenses 目录。组装工具会将这些文件一并提取到输出目录。
+原创代码、脚本和文档使用 [MIT](LICENSE)。NMXVolume 链接了 Lilu 插件启动代码，分发时请保留 [Lilu 版权及许可声明](NMXVolume/Lilu-LICENSE.txt)。其余第三方驱动、固件和依赖遵循各自的许可，未随仓库重新授权。无线发行包包含 GPL、MIT 及独立固件条款，详见完整包的 Notices/WCN7850 目录。
